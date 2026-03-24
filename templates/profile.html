@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+
+<style>
+body{
+    font-family:Segoe UI;
+    background:linear-gradient(135deg,#36d1dc,#5b86e5);
+    margin:0;
+}
+
+.container{
+    max-width:750px;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+h2{text-align:center;margin-bottom:25px}
+
+label{font-weight:600;margin-top:15px;display:block}
+
+input,select{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    margin-top:25px;
+    width:100%;
+    padding:14px;
+    font-size:17px;
+    background:#4e73df;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{background:#2e59d9}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Academic & Career Profile</h2>
+
+<form action="/test" method="GET">
+
+<label>12th Stream</label>
+<select name="stream" required>
+<option>Science</option>
+<option>Commerce</option>
+<option>Arts</option>
+<option>Any</option>
+</select>
+
+<label>12th Percentage</label>
+<input type="number" name="twelfth" required>
+
+<label>Preferred Career Field</label>
+<select name="interest" required>
+<option>Computers / IT</option>
+<option>Medical</option>
+<option>Business</option>
+<option>Engineering</option>
+<option>Creative Fields</option>
+<option>Teaching / Education</option>
+<option>Law</option>
+<option>Government Jobs</option>
+</select>
+
+<label>Desired Salary Level</label>
+<select name="salary">
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+<option>Very High</option>
+</select>
+
+<label>Preferred Location</label>
+<select name="location">
+<option>India</option>
+<option>Abroad</option>
+<option>No Preference</option>
+</select>
+
+<label>Study Duration</label>
+<select name="study">
+<option>Short Course</option>
+<option>Bachelor Degree</option>
+<option>Master Degree</option>
+<option>Long Study</option>
+</select>
+
+<button type="submit">Continue to Assessment</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

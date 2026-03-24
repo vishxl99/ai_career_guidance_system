@@ -1,0 +1,39 @@
+career,field,min_stream,min_marks,entry_path,study_level,avg_salary,demand,location,analytical,creative,technical,social,leadership,risk,skills,courses,roadmap
+Software Engineer,Computers / IT,Science,60,Bachelor,Bachelor,High,Very High,Any,9,3,10,2,5,4,Programming|DSA|Problem_Solving,BTech_CSE|BCA,Learn_programming→Degree→Projects→Internship→Job
+Data Scientist,Computers / IT,Science,70,Master,Master,Very High,Very High,Any,10,2,9,2,4,4,Statistics|ML|Python,BTech|MSc_DataScience,Math_basics→Coding→ML_projects→Internship→Job
+Web Developer,Computers / IT,Any,45,Diploma,Bachelor,High,High,Any,7,5,9,4,4,5,HTML|CSS|JavaScript|Frameworks,BCA|Web_Dev_Course,Learn_web_basics→Projects→Portfolio→Internship→Job
+Network Engineer,Computers / IT,Science,55,Diploma,Bachelor,High,High,Any,8,2,9,3,5,4,Networking|Cisco|Security,BTech_IT|Networking_Diploma,Networking_basics→Certification→Internship→Engineer
+UI/UX Designer,Computers / IT,Any,45,Bachelor,Bachelor,High,High,Any,3,9,5,6,4,5,Design_Thinking|Figma|Creativity,Design_Degree|UX_Course,Learn_tools→Portfolio→Internship→Designer
+Mobile App Developer,Computers / IT,Any,50,Bachelor,Bachelor,High,High,Any,8,4,9,3,4,5,Java|Kotlin|Flutter,BCA|App_Dev_Course,Programming→Build_apps→Publish→Job
+IT Support Specialist,Computers / IT,Any,40,ITI,Short Course,Medium,High,Any,5,3,7,6,4,2,Hardware|Networking,ITI_Computer,ITI→Apprenticeship→Certification→Job
+Cloud Engineer,Computers / IT,Science,65,Bachelor,Bachelor,Very High,Very High,Any,9,2,10,2,4,4,Cloud|Linux|DevOps,BTech_IT,Learn_cloud→Certification→Projects→Engineer
+AI Engineer,Computers / IT,Science,75,Master,Master,Very High,Very High,Any,10,2,10,2,4,5,AI|ML|Python,BTech_AI|MTech_AI,Math→Coding→AI_projects→Research→Job
+Computer Technician (ITI),Computers / IT,Any,40,ITI,Short Course,Medium,High,Any,5,2,8,3,3,2,Hardware_Repair|Networking,ITI_COA,ITI→Workshop_training→Certification→Technician
+Hardware Engineer,Computers / IT,Science,60,Bachelor,Bachelor,High,High,Any,8,3,10,2,4,3,Electronics|Circuits,BTech_ECE,Electronics_basics→Projects→Internship→Engineer
+Game Developer,Computers / IT,Any,50,Bachelor,Bachelor,High,Medium,Any,7,8,8,3,4,6,C++|Unity|Game_Design,BTech|Game_Dev_Course,Learn_engine→Create_games→Portfolio→Studio_job
+Database Administrator,Computers / IT,Science,55,Bachelor,Bachelor,High,High,Any,9,2,9,3,4,3,SQL|DB_Management,BTech_IT,SQL_learning→Certification→Internship→DBA
+DevOps Engineer,Computers / IT,Science,65,Bachelor,Bachelor,Very High,Very High,Any,9,2,10,2,5,4,Linux|Docker|CI_CD,BTech_IT,Sysadmin→Automation→Cloud→DevOps
+
+Doctor,Medical,Science,75,Long Study,Long Study,Very High,Very High,Any,8,4,6,9,7,3,Biology|Diagnosis|Patient_Care,MBBS,NEET→MBBS→Internship→Specialization→Practice
+Nurse,Medical,Science,55,Bachelor,Bachelor,Medium,Very High,Any,5,4,5,9,4,2,Patient_Care|Medical_Knowledge,BSc_Nursing,Nursing_degree→Hospital_training→Staff_nurse
+Pharmacist,Medical,Science,60,Bachelor,Bachelor,High,High,Any,7,3,6,6,4,2,Pharmacy|Drug_Knowledge,BPharm,Pharmacy_degree→License→Pharmacist
+Physiotherapist,Medical,Science,55,Bachelor,Bachelor,High,High,Any,6,4,5,9,4,2,Rehabilitation|Anatomy,BPT,Physio_degree→Clinical_training→Practice
+Medical Lab Technician,Medical,Science,50,Diploma,Bachelor,Medium,High,Any,6,3,7,5,3,2,Lab_Tests|Pathology,DMLT,Lab_training→Hospital_job
+Radiology Technician,Medical,Science,50,Diploma,Bachelor,High,High,Any,6,2,8,5,3,2,XRay|Imaging,Radiology_Diploma,Training→Certification→Technician
+Psychologist,Medical,Arts,55,Master,Master,High,High,Any,6,7,2,10,5,2,Counseling|Psychology,BA_Psychology|MA_Psychology,UG→PG→Internship→Practice
+Dentist,Medical,Science,70,Long Study,Long Study,Very High,High,Any,7,4,5,8,6,3,Dental_Science,BDS,BDS→Internship→Clinic
+Veterinary Doctor,Medical,Science,65,Long Study,Long Study,High,Medium,Any,6,4,5,8,5,3,Animal_Care,BVSc,BVSc→Internship→Practice
+Public Health Specialist,Medical,Science,60,Master,Master,High,High,Any,7,4,5,8,6,3,Epidemiology|Policy,MPH,Medical_degree→MPH→Public_health_job
+
+Chartered Accountant,Business,Commerce,70,Long Study,Long Study,Very High,Very High,Any,8,3,4,6,7,3,Accounting|Taxation|Auditing,CA_Course,Foundation→Inter→Articleship→Final→CA
+Business Manager,Business,Commerce,50,Bachelor,Bachelor,High,High,Any,6,5,4,9,10,7,Management|Leadership,BBA|MBA,BBA→MBA→Manager_role
+Investment Banker,Business,Commerce,75,Master,Master,Very High,High,Any,9,3,4,6,8,7,Finance|Analysis,MBA_Finance,Finance_degree→MBA→Banking_job
+Accountant,Business,Commerce,50,Bachelor,Bachelor,Medium,High,Any,7,2,4,6,5,2,Accounting|Tally,BCom,Commerce_degree→Accounting_job
+Entrepreneur,Business,Any,40,Any,Any,Very High,Medium,Any,6,7,5,7,10,10,Business_Planning|Risk,Any,Idea→Startup→Scale
+Marketing Manager,Business,Any,50,Bachelor,Bachelor,High,High,Any,5,8,4,8,9,8,Marketing|Strategy,BBA_Marketing,BBA→Experience→Manager
+Digital Marketer,Business,Any,40,Short Course,Short Course,High,Very High,Any,4,8,4,7,6,6,SEO|Social_Media,Digital_Marketing_Course,Course→Projects→Agency_job
+Sales Manager,Business,Any,45,Bachelor,Bachelor,High,High,Any,5,6,3,9,8,8,Sales|Negotiation,BBA,BBA→Sales_exec→Manager
+HR Manager,Business,Any,50,Bachelor,Bachelor,High,High,Any,4,6,3,9,8,4,HR|Recruitment,MBA_HR,MBA→HR_role
+Bank Officer,Business,Any,60,Bachelor,Bachelor,High,High,India,6,3,4,7,6,3,Finance|Reasoning,Banking_Exam,Graduate→Bank_exam→Officer
+
+Graphic Designer,Creative Fields,Any,40,Short Course,Short Course,Medium,High,Any,2,10,3,5,4,6,Design|Creativity|Tools,Design_Diploma,Learn_tools→Portfolio→Freelance→Studio_job

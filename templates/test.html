@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Psychometric Assessment</title>
+
+<style>
+body{
+    font-family:Segoe UI;
+    background:linear-gradient(135deg,#4e73df,#1cc88a);
+    margin:0;
+}
+
+.container{
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:35px;
+    border-radius:16px;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+
+h2{text-align:center}
+
+.question{
+    background:#f7f9fc;
+    padding:14px;
+    margin:15px 0;
+    border-radius:8px;
+}
+
+button{
+    margin-top:25px;
+    width:100%;
+    padding:14px;
+    font-size:18px;
+    background:#4e73df;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{background:#2e59d9}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Psychometric Assessment</h2>
+
+<form action="/result" method="POST">
+
+<!-- Hidden Profile Data -->
+<input type="hidden" name="stream" value="{{ profile.stream }}">
+<input type="hidden" name="twelfth" value="{{ profile.twelfth }}">
+<input type="hidden" name="interest" value="{{ profile.interest }}">
+<input type="hidden" name="salary" value="{{ profile.salary }}">
+<input type="hidden" name="location" value="{{ profile.location }}">
+<input type="hidden" name="study" value="{{ profile.study }}">
+
+<div class="question">Logical problems excite me<br>
+<input type="radio" name="q1" value="5" required> Agree
+<input type="radio" name="q1" value="1"> Disagree</div>
+
+<div class="question">I enjoy artistic activities<br>
+<input type="radio" name="q2" value="1" required> Agree
+<input type="radio" name="q2" value="5"> Disagree</div>
+
+<div class="question">I enjoy working with computers<br>
+<input type="radio" name="q3" value="5" required> Agree
+<input type="radio" name="q3" value="1"> Disagree</div>
+
+<div class="question">Helping people gives me satisfaction<br>
+<input type="radio" name="q4" value="1" required> Agree
+<input type="radio" name="q4" value="5"> Disagree</div>
+
+<div class="question">I like taking charge<br>
+<input type="radio" name="q5" value="5" required> Agree
+<input type="radio" name="q5" value="1"> Disagree</div>
+
+<div class="question">I prefer following instructions<br>
+<input type="radio" name="q6" value="1" required> Agree
+<input type="radio" name="q6" value="5"> Disagree</div>
+
+<div class="question">I enjoy taking risks<br>
+<input type="radio" name="q7" value="5" required> Agree
+<input type="radio" name="q7" value="1"> Disagree</div>
+
+<div class="question">Job security is important<br>
+<input type="radio" name="q8" value="1" required> Agree
+<input type="radio" name="q8" value="5"> Disagree</div>
+
+<div class="question">I prefer facts over imagination<br>
+<input type="radio" name="q9" value="5" required> Agree
+<input type="radio" name="q9" value="1"> Disagree</div>
+
+<div class="question">Creativity is more important than logic<br>
+<input type="radio" name="q10" value="1" required> Agree
+<input type="radio" name="q10" value="5"> Disagree</div>
+
+<div class="question">I prefer working alone<br>
+<input type="radio" name="q11" value="5" required> Agree
+<input type="radio" name="q11" value="1"> Disagree</div>
+
+<div class="question">I enjoy teamwork<br>
+<input type="radio" name="q12" value="1" required> Agree
+<input type="radio" name="q12" value="5"> Disagree</div>
+
+<div class="question">I motivate others easily<br>
+<input type="radio" name="q13" value="5" required> Agree
+<input type="radio" name="q13" value="1"> Disagree</div>
+
+<div class="question">I avoid responsibility<br>
+<input type="radio" name="q14" value="1" required> Agree
+<input type="radio" name="q14" value="5"> Disagree</div>
+
+<div class="question">I am comfortable with uncertainty<br>
+<input type="radio" name="q15" value="5" required> Agree
+<input type="radio" name="q15" value="1"> Disagree</div>
+
+<div class="question">I prefer stable routines<br>
+<input type="radio" name="q16" value="1" required> Agree
+<input type="radio" name="q16" value="5"> Disagree</div>
+
+<button type="submit">Get Career Recommendation</button>
+
+</form>
+
+</div>
+</body>
+</html>
